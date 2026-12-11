@@ -1,0 +1,2 @@
+This is some sample text. It should be neatly cut up by a program in the same folder as this text. One, two, three, lord, pay my fee!
+Fish fish fish, apples and pineapples
