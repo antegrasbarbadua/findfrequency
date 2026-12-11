@@ -2,7 +2,6 @@ def FindFrequency(text):
     import string
     from string import punctuation
     dict = {}
-    punct = string.punctuation
     dictpunct = "[()]"
     text = text.lower().translate(str.maketrans("", "", string.punctuation)) #why not just have it be like replace except for every character???
     list = text.split()
